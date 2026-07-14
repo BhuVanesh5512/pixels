@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+body ,html{
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+.card:hover{
+  cursor:pointer;
+}
+.sidebar a:hover{
+  background-color:lightgray;
+}
+.sidebar  .active{
+  background-color:black;
+  color:white !important;
+}
