@@ -12,7 +12,7 @@ $(document).ready(function(){
   }
 }, 100);
 
-      const api_key = "pYxYTPz50QmgjqHA2sQDzTOMKya3O9gXSPRyiZOLWtb0U57No2Ui28UV";
+      const api_key = "";
    $(document).on("click",".logoutBtn",function() {
   localStorage.removeItem("token");
   window.location.href = "./login.html";
